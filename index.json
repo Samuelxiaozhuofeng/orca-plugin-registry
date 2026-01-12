@@ -1,0 +1,25 @@
+{
+    "plugins": [
+      {
+        "id": "my-orca-plugin",
+        "name": "My Orca Plugin",
+        "description": "One-line description of what it does.",
+        "author": "YourName",
+        "version": "1.0.0",
+        "downloadUrl": "https://github.com/OWNER/PLUGIN_REPO/releases/download/v1.0.0/my-orca-plugin.zip",
+        "repo": "OWNER/PLUGIN_REPO",
+        "homepageUrl": "https://github.com/OWNER/PLUGIN_REPO",
+        "tags": ["utility", "editor"]
+      },
+      {
+        "id": "orca-plugin-marketplace",
+        "name": "Plugin Marketplace",
+        "description": "Browse and download plugins from a GitHub registry index.json.",
+        "author": "samdagreat",
+        "version": "1.0.0",
+        "downloadUrl": "https://github.com/samdagreat/orca-plugin-marketplace/releases/download/v1.0.0/orca-plugin-marketplace.zip",
+        "repo": "samdagreat/orca-plugin-marketplace",
+        "tags": ["marketplace"]
+      }
+    ]
+  }
